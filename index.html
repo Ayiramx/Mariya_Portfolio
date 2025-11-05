@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mariya Alexander — Portfolio</title>
+  <meta name="description" content="Mariya Alexander — Electronics & Biomedical Engineer. Embedded systems, assistive tech, and hardware prototyping." />
+
+  <style>
+    :root{
+      --bg:#fbfcfd;
+      --card:#ffffff;
+      --text:#0f1724;
+      --muted:#5b6b7a;
+      --accent:#0ea5b7;
+      --radius:12px;
+      --container:1100px;
+      --max-width:920px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family: Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+      padding-bottom:60px;
+    }
+    .wrap{max-width:var(--container);margin:40px auto;padding:28px;}
+    header{
+      background:linear-gradient(180deg, rgba(14,165,183,0.06), rgba(255,255,255,0));
+      border-radius:var(--radius);
+      padding:28px;
+      display:flex;
+      gap:20px;
+      align-items:center;
+      justify-content:space-between;
+      box-shadow:0 6px 18px rgba(14,165,183,0.06);
+      flex-wrap:wrap;
+    }
+    h1{font-size:1.6rem;color:var(--text);}
+    .lead{color:var(--muted);font-size:0.98rem;}
+    nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+    nav a{
+      text-decoration:none;
+      color:var(--accent);
+      font-weight:600;
+      padding:8px 12px;
+      border-radius:10px;
+      font-size:0.92rem;
+    }
+    nav a:hover{background:rgba(14,165,183,0.08);}
+    section{margin-top:2rem;}
+    main{max-width:var(--max-width);margin:auto;}
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:20px;
+      box-shadow:0 6px 18px rgba(11,22,33,0.03);
+      margin-bottom:1rem;
+    }
+    h2{
+      font-size:1.05rem;
+      color:var(--text);
+      margin-bottom:10px;
+      border-left:4px solid var(--accent);
+      padding-left:10px;
+    }
+    .project h3{color:var(--accent);margin-bottom:6px;font-size:1rem;}
+    .tech{font-size:0.9rem;color:var(--muted);margin-top:6px;}
+    .contact-list a{color:var(--accent);text-decoration:none;font-weight:600;}
+    .contact-list a:hover{text-decoration:underline;}
+    footer{text-align:center;color:var(--muted);font-size:0.9rem;margin-top:2rem;}
+    .resume-btn{
+      background:var(--accent);
+      color:#fff;
+      padding:8px 14px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.2s;
+    }
+    .resume-btn:hover{background:#08919f;}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Mariya Alexander</h1>
+        <div class="lead">Electronics &amp; Biomedical Engineer — Embedded Systems · Assistive Technology · Hardware Design</div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="my_resume.pdf" target="_blank" class="resume-btn">View Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p style="margin-top:10px;">
+          I am an Electronics &amp; Biomedical Engineer passionate about developing assistive and intelligent hardware systems that integrate technology with healthcare. My interests include embedded systems, signal processing, and biomedical device design.
+        </p>
+        <p style="margin-top:10px;">
+          <a href="my_resume.pdf" target="_blank" class="resume-btn" style="background:#e7f8fa;color:#0ea5b7;">📄 View My Resume (PDF)</a>
+        </p>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>Projects</h2>
+
+        <div class="project">
+          <h3>SPINE — Smart Powered Integrated Neuro-Mobility Equipment</h3>
+          <p>Engineered a modular sit-to-stand wheelchair with detachable electric mobility, fall detection, and healthcare monitoring to assist paraplegic users.</p>
+          <p class="tech">Technologies: Arduino UNO · DC Linear Actuator · MPU6050 Sensor · Motor Driver · SolidWorks</p>
+        </div>
+
+        <div class="project">
+          <h3>Speech Transcription Device for Deaf Students</h3>
+          <p>Co-created a real-time speech-to-text AR device using Raspberry Pi, NLP, and OLED projection to assist deaf students in classrooms.</p>
+          <p class="tech">Technologies: Raspberry Pi · Python · 3D Printing · NLP</p>
+        </div>
+
+        <div class="project">
+          <h3>WindowWave</h3>
+          <p>Developed an automated window system for smart climate control using microcontrollers and sensors to enhance comfort and energy efficiency.</p>
+          <p class="tech">Technologies: Microcontrollers · DHT11 Sensor · Servomotor · C Programming</p>
+        </div>
+      </section>
+
+      <section id="experience" class="card">
+        <h2>Experience</h2>
+        <h3>KELTRON Component Complex Ltd (KCCL), Kannur</h3>
+        <p><strong>Internship Trainee – Electronics Manufacturing & Testing | 2 Weeks</strong></p>
+        <p>Completed training focused on the manufacturing, classification, and testing of capacitors, supercapacitors, and resistors, gaining exposure to industrial processes and machinery operation.</p>
+        <p class="tech">Technologies: Electronic Component Testing Systems · Industrial Manufacturing & Quality Control Equipment</p>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <div class="contact-list" style="margin-top:10px;">
+          <a href="mailto:mariyaalexander.mec@gmail.com">mariyaalexander.mec@gmail.com</a>
+          <a href="https://www.linkedin.com/in/mariya-alexander/" target="_blank">linkedin.com/in/mariya-alexander</a>
+          <a href="https://github.com/Ayiramx" target="_blank">github.com/Ayiramx</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2025 Mariya Alexander — Electronics & Biomedical Engineer
+    </footer>
+  </div>
+</body>
+</html>
